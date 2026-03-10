@@ -1,0 +1,6 @@
+streamlit
+ultralytics
+pandas
+pillow
+matplotlib
+opencv-python-headless
